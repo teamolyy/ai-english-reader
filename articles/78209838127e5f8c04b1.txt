@@ -1,0 +1,29 @@
+OpenAI 前沿模型在五小时内破解了英国最复杂的网络测试
+OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours
+来源：The Guardian · 2026-12-01T18:13:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYy1yQXNvcXZ5ZV80Ul9LOFlLempfSVY2TVYtQUM5cWdkWU13WWJwRE5UVVBqb0l4aU1Dck5zSWNpXzkyaEpfbHRTWWhsWFVhQTktOE5Pa1JOYmdHZXVSRjdob2ZPZ0JKU0FqaFFzUFFCam45QTF5RTR6aE81enJUOVZZMVhRR0NTTk5kUmNWU0hJNUtmNUxCRV9seEx4QUZTcUJWMjZmNU9WZW1qZVFhVE5SeEVSdDNvT1oxNG1YV3c?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours. OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours The Guardian
+
+[中文]
+OpenAI 前沿模型在五小时内破解了英国最复杂的网络测试。《卫报》
+
+重点短语与搭配
+- frontier model：前沿模型
+  用法：指处于人工智能技术发展最尖端、能力最强的模型。
+- sophisticated cyber-test：复杂的网络测试
+  用法：用于描述技术难度高、设计精密的网络安全评估。
+
+语法拆解
+- cracks [object] in [time duration]：cracks UK’s most sophisticated cyber-test in five hours
+  表示在特定时间内完成某项高难度任务，强调效率。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYy1yQXNvcXZ5ZV80Ul9LOFlLempfSVY2TVYtQUM5cWdkWU13WWJwRE5UVVBqb0l4aU1Dck5zSWNpXzkyaEpfbHRTWWhsWFVhQTktOE5Pa1JOYmdHZXVSRjdob2ZPZ0JKU0FqaFFzUFFCam45QTF5RTR6aE81enJUOVZZMVhRR0NTTk5kUmNWU0hJNUtmNUxCRV9seEx4QUZTcUJWMjZmNU9WZW1qZVFhVE5SeEVSdDNvT1oxNG1YV3c?oc=5

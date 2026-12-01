@@ -1,0 +1,27 @@
+在风险投资机构对 Soket 的人工智能模型雄心望而却步后，India 领投了其 2700 万美元的融资。
+India leads Soket’s $27M round after VCs balked at its AI model ambitions
+来源：TechCrunch AI · 2026-12-01T08:30:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions
+
+==========================================================
+第 01 段
+
+[English]
+India leads Soket’s $27M round after VCs balked at its AI model ambitions. Soket AI is already in talks to raise more than $200 million
+
+[中文]
+在风险投资机构对 Soket 的人工智能模型雄心望而却步后，India 领投了其 2700 万美元的融资。Soket AI 已经在商谈筹集超过 2 亿美元的资金。
+
+重点短语与搭配
+- in talks to：正在商谈以……
+  用法：用于描述正在进行的商务谈判或筹备阶段。
+
+语法拆解
+- be in talks to do something：is already in talks to raise more than $200 million
+  固定搭配，表示某人或某机构正处于商讨某项计划的进程中。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions
