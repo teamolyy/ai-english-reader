@@ -1,0 +1,31 @@
+Anthropic 首席执行官表示，下一个主要 AI 模型将推迟 6 周发布以提高安全性：这对客户意味着什么？
+Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?
+来源：VentureBeat · 2026-11-30T19:13:34+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVNicEhyaEFRTGRCTlRnM1dOci1qWDBhdk5XbzFrSTJ2SG0xR2Q3YVhzT2Zyek8tQmZYRmxhZFNVQWVndk9pXzFHUU9fWkZPeVlXWkJ3T0MzNjRHNThIbmx0VldGZXBjTVJoc05IM0ZaTklqOEFjcHZMb19aZkxiQzNpaFdoeUJUSEZ1OFVPMm5oS3VIak44X3VnaFNVQ2Ntbnh6ek1jSzR0RlhCeXZrYWxFNEJVcDlZTGE3c0tFZWpUdDliaGxlLUc5MDJVTjRyNVB4d2w5R3U2b2xjNlYyWjE1UQ?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?. Anthropic CEO says
+
+[中文]
+Anthropic 首席执行官表示，下一个主要 AI 模型将推迟 6 周发布以提高安全性：这对客户意味着什么？。Anthropic 首席执行官表示
+
+重点短语与搭配
+- major AI model：主要人工智能模型
+  用法：用于描述科技公司研发的核心产品或大型语言模型。
+- improve safety：提高安全性
+  用法：常用于科技领域，指增强系统的稳健性或减少潜在风险。
+- what does it mean for：这对……意味着什么
+  用法：用于询问某项决策或事件对特定群体产生的影响。
+
+语法拆解
+- be delayed for [time duration]：will be delayed for 6 weeks
+  被动语态结构，用于说明某事被延期了特定的时长。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVNicEhyaEFRTGRCTlRnM1dOci1qWDBhdk5XbzFrSTJ2SG0xR2Q3YVhzT2Zyek8tQmZYRmxhZFNVQWVndk9pXzFHUU9fWkZPeVlXWkJ3T0MzNjRHNThIbmx0VldGZXBjTVJoc05IM0ZaTklqOEFjcHZMb19aZkxiQzNpaFdoeUJUSEZ1OFVPMm5oS3VIak44X3VnaFNVQ2Ntbnh6ek1jSzR0RlhCeXZrYWxFNEJVcDlZTGE3c0tFZWpUdDliaGxlLUc5MDJVTjRyNVB4d2w5R3U2b2xjNlYyWjE1UQ?oc=5

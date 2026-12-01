@@ -1,0 +1,27 @@
+我们正在为搜索服务历史记录推出一项新的模型训练控制功能。
+We're rolling out a new model training control for Search Services History.
+来源：Google AI Blog · 2026-11-30T15:00:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://blog.google/products-and-platforms/products/search/search-services-history-controls
+
+==========================================================
+第 01 段
+
+[English]
+We're rolling out a new model training control for Search Services History..
+
+[中文]
+我们正在为搜索服务历史记录推出一项新的模型训练控制功能。
+
+重点短语与搭配
+- rolling out：推出，发布
+  用法：常用于软件、产品或服务的正式发布或推广。
+- model training control：模型训练控制
+  用法：指对机器学习模型训练过程进行管理或设置的权限/功能。
+- Search Services History：搜索服务历史记录
+  用法：特定产品或功能的名称，通常作为专有名词使用。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://blog.google/products-and-platforms/products/search/search-services-history-controls
