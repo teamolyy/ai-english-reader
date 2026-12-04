@@ -1,0 +1,29 @@
+Ash：一款专为边缘计算打造的领先物理人工智能模型
+Ash: a leading Physical AI model built for the edge
+来源：Hugging Face Blog · 2026-12-04T15:30:06+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+
+==========================================================
+第 01 段
+
+[English]
+Ash: a leading Physical AI model built for the edge.
+
+[中文]
+Ash：一款专为边缘计算打造的领先物理人工智能模型。
+
+重点短语与搭配
+- Physical AI：物理人工智能
+  用法：指能够与物理世界交互并感知环境的AI系统。
+- built for the edge：专为边缘计算打造
+  用法：描述技术产品针对边缘计算环境（而非云端）进行优化。
+
+语法拆解
+- a [adjective] [noun] [past participle phrase]：a leading Physical AI model built for the edge
+  使用过去分词短语作后置定语，修饰前面的名词，表示被动或完成的状态。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
