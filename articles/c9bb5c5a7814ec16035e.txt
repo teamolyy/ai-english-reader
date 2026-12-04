@@ -1,0 +1,27 @@
+亚马逊推出 Ergo，一款专为其 Trainium 芯片调优的免费 AI 模型
+Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips
+来源：Forbes · 2026-12-03T16:37:09+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxOb19VRlZ3LTJ4MGhBTkk0MzB4b3FIMVF5VW1jUmJTZ0hPeWNkVy15bVc2NF9TZ3R2dXpVa3Z5Ti1EcmNOeHlwMXlqbk84RjN3NVptbHJPMHFpdFl3c01ITG1acE81cHJfQm1yTllwbzFlSU55NWRDcnZGYWRnV3ZQMktjdHdNa0Z4UmV6dVV5WXR6YkIyc3Z6QUFGM3dlbTZhMUlIZFBTZzBRQ3VzNXYxamZXRWNmOFEyb1gtVnd3?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips. Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium
+
+[中文]
+亚马逊推出 Ergo，一款专为其 Trainium 芯片调优的免费 AI 模型。亚马逊推出 Ergo，一款专为其 Trainium 芯片调优的免费 AI 模型
+
+重点短语与搭配
+- Tuned For：为……进行调优/优化
+  用法：常用于描述软件或模型针对特定硬件环境进行的性能适配。
+
+语法拆解
+- Past participle as post-modifier：A Free AI Model Tuned For Its Own Trainium Chips
+  过去分词短语“Tuned For...”作后置定语，修饰前面的名词“AI Model”，表示被动含义。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMivgFBVV95cUxOb19VRlZ3LTJ4MGhBTkk0MzB4b3FIMVF5VW1jUmJTZ0hPeWNkVy15bVc2NF9TZ3R2dXpVa3Z5Ti1EcmNOeHlwMXlqbk84RjN3NVptbHJPMHFpdFl3c01ITG1acE81cHJfQm1yTllwbzFlSU55NWRDcnZGYWRnV3ZQMktjdHdNa0Z4UmV6dVV5WXR6YkIyc3Z6QUFGM3dlbTZhMUlIZFBTZzBRQ3VzNXYxamZXRWNmOFEyb1gtVnd3?oc=5

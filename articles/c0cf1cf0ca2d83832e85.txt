@@ -1,0 +1,31 @@
+MiniMax 股价因使用国产芯片的新 AI 模型而飙升 48%
+MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips
+来源：Bloomberg.com · 2026-12-04T02:10:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips. MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips Bloomberg.com
+
+[中文]
+MiniMax 股价因使用国产芯片的新 AI 模型而飙升 48%。MiniMax 股价因使用国产芯片的新 AI 模型而飙升 48% Bloomberg.com
+
+重点短语与搭配
+- Shares Jump：股价飙升
+  用法：用于描述金融市场中股票价格在短时间内大幅上涨。
+- New AI Model：新型人工智能模型
+  用法：科技新闻中常用的术语，指代最新发布的人工智能技术产品。
+- Chinese Chips：国产芯片
+  用法：指代中国制造的半导体芯片，常用于讨论科技供应链或地缘政治话题。
+
+语法拆解
+- Jump [percentage] on [cause]：Shares Jump 48% on New AI Model
+  这是一种新闻标题常用的句式，用 on 来引出导致股价变动的原因。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5
