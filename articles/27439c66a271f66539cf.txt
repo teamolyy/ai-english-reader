@@ -1,0 +1,33 @@
+Reflection Robotics 的新模型旨在实现电子制造业的一次性生产。
+Reflection Robotics’ new model aims to one-shot electronics manufacturing
+来源：TechCrunch AI · 2026-12-09T12:00:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing
+
+==========================================================
+第 01 段
+
+[English]
+Reflection Robotics’ new model aims to one-shot electronics manufacturing. It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.
+
+[中文]
+Reflection Robotics 的新模型旨在实现电子制造业的一次性生产。对于物理人工智能来说，这是一个炒作的季节，但 Reflection Robotics 采取了一种更低调的方法。
+
+重点短语与搭配
+- season of hype：炒作的季节；热潮期
+  用法：形容某个领域在一段时间内受到过度关注或宣传。
+- physical AI：物理人工智能
+  用法：指将人工智能技术应用于物理机器人或硬件设备。
+- quieter approach：更低调的方法
+  用法：指不张扬、不引人注目的行事方式。
+
+语法拆解
+- It’s been a...：It’s been a season of hype
+  使用现在完成时态，表示从过去持续到现在的状态或经历。
+- took a... approach：took a quieter approach
+  固定搭配，表示“采取某种方法/策略”。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing

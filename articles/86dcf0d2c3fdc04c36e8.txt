@@ -1,0 +1,29 @@
+“嗯，确实如此，但是”：OpenAI 总裁 Greg Brockman 表示，Meta 免费的 Muse 无法与 ChatGPT 每月 20 美元订阅服务背后的“功能强大得多的模型”相提并论。
+‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots
+来源：Fortune · 2026-12-09T01:00:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots. ‘Well, that’s
+
+[中文]
+“嗯，确实如此，但是”：OpenAI 总裁 Greg Brockman 表示，Meta 免费的 Muse 无法与 ChatGPT 每月 20 美元订阅服务背后的“功能强大得多的模型”相提并论。“嗯，确实如此，但是”
+
+重点短语与搭配
+- that’s true, but：确实如此，但是
+  用法：用于对话中表示部分认同后的转折。
+- can’t match：无法比拟
+  用法：用于比较两者水平差距。
+
+语法拆解
+- behind [noun]：behind ChatGPT’s $20 Dots
+  表示作为某项服务或产品的底层支撑。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5
