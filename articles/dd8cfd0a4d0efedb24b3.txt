@@ -1,0 +1,19 @@
+使用我们迄今为止最出色的图像模型 Nano Banana 3，在搜索中创建和编辑图像。
+Create and edit images in Search with Nano Banana 3, our best image model yet.
+来源：Google AI Blog · 2026-12-08T17:00:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://blog.google/products-and-platforms/products/search/nano-banana-3-search
+
+==========================================================
+第 01 段
+
+[English]
+Create and edit images in Search with Nano Banana 3, our best image model yet..
+
+[中文]
+使用我们迄今为止最出色的图像模型 Nano Banana 3，在搜索中创建和编辑图像。。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://blog.google/products-and-platforms/products/search/nano-banana-3-search
