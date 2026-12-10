@@ -1,0 +1,29 @@
+中国人工智能模型在性能上被美国竞争对手超越，且成本差距被克服，正逐渐失去优势。
+Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap
+来源：CNBC · 2026-12-10T07:24:51+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap. Chinese AI models lose ground as U.S. rivals dominate on performance,
+
+[中文]
+中国人工智能模型在性能上被美国竞争对手超越，且成本差距被克服，正逐渐失去优势。中国人工智能模型在性能上被美国竞争对手超越，正逐渐失去优势。
+
+重点短语与搭配
+- lose ground：失去优势，处于劣势
+  用法：常用于描述在竞争中逐渐落后于对手。
+- dominate on performance：在性能上占据主导地位
+  用法：用于强调某一方在特定领域（如性能）具有压倒性优势。
+
+语法拆解
+- as [clause]：as U.S. rivals dominate on performance
+  这里的 as 表示“随着”或“因为”，引导从句说明主句动作发生的原因或背景。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5

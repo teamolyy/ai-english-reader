@@ -1,0 +1,29 @@
+谷歌新的 Gemini 转录模型直接内置于应用程序中
+Google’s new Gemini transcription models are built right into the app
+来源：The Verge AI · 2026-12-10T19:46:23+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
+
+==========================================================
+第 01 段
+
+[English]
+Google’s new Gemini transcription models are built right into the app. Google is launching two new AI models for audio transcription, and they'll be available
+
+[中文]
+谷歌新的 Gemini 转录模型直接内置于应用程序中。谷歌正在推出两款用于音频转录的新型人工智能模型，它们即将上线
+
+重点短语与搭配
+- audio transcription：音频转录
+  用法：指将语音内容转换为文字记录的技术或过程。
+- launching two new AI models：推出两款新的人工智能模型
+  用法：用于描述科技公司发布新产品或服务的动作。
+
+语法拆解
+- they'll be available：they'll be available
+  将来时态，表示某物在未来某个时间点可以被使用或获取。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
