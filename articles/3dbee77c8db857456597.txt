@@ -1,0 +1,29 @@
+OpenAI 发布了具备原生音视频感知能力和 24 小时持续模式的 GPT-6.3 Astra
+OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode
+来源：VentureBeat · 2026-12-11T19:04:00+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode. OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode VentureBeat
+
+[中文]
+OpenAI 发布了具备原生音视频感知能力和 24 小时持续模式的 GPT-6.3 Astra。OpenAI 发布了具备原生音视频感知能力和 24 小时持续模式的 GPT-6.3 Astra VentureBeat
+
+重点短语与搭配
+- native audio-video perception：原生音视频感知
+  用法：用于描述人工智能模型直接处理和理解音频与视频数据的能力。
+- Persistent mode：持续模式
+  用法：指系统或程序在后台长时间运行而不中断的状态。
+
+语法拆解
+- with [noun phrase]：with native audio-video perception
+  使用介词 with 来引出某事物所具备的特征或属性。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5
