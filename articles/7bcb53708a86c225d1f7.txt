@@ -1,0 +1,23 @@
+OpenAI 发布 GPT-6.3 Astra，与 Anthropic 的人工智能竞争加剧
+OpenAI Unveils GPT-6.3 Astra As AI Competition With Anthropic Intensifies
+来源：Forbes Middle East · 2026-12-12T11:38:18+00:00
+阅读模式：短句精读 · 未获全文转载授权
+原文链接：https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWVBfRHpBNlRIV0JTMUVvN3M2SkE3QVcxeTNTSWE5eHRpQ24tTV8tSmY0TEhyRzZzZ2hNNU1hN3FQWWtYTWZ1VGlGTGpudHpvbHh3aHdrR3NZWUFNMzJGMXQtUzdTSmViZGRaYlViV3k0RzFJOWxqMWNLQ2hnS0FTRVJvMmY0S2taUjYxbTBLM09yaDhOT09NdjU4dmFzbXBxUTd3djFnMHFMaGphS1ZHNWFqZjZWRFhuQzlpc2N2X2NPSlJzbHd4MUFFeXlFTWZOTHpRLVR5SUpwVXpnZWFhOWdSMXR4Nzc1SFU2V0pUemxKeE5FM3c?oc=5
+
+==========================================================
+第 01 段
+
+[English]
+OpenAI Unveils GPT-6.3 Astra As AI Competition With Anthropic Intensifies. OpenAI Unveils GPT-6.3 Astra As AI Competition With Anthropic Intensifies Forbes Middle East
+
+[中文]
+OpenAI 发布 GPT-6.3 Astra，与 Anthropic 的人工智能竞争加剧。OpenAI 发布 GPT-6.3 Astra，与 Anthropic 的人工智能竞争加剧 《福布斯》中东版
+
+重点短语与搭配
+- Forbes Middle East：《福布斯》中东版
+  用法：指代《福布斯》杂志针对中东地区发行的版本。
+
+----------------------------------------------------------
+
+提示：gemini-3.1-flash-lite API 机器翻译，未经人工逐句审核；短语与语法讲解可能遗漏或误判；数字、型号与重要结论请核对原文。
+原文链接：https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWVBfRHpBNlRIV0JTMUVvN3M2SkE3QVcxeTNTSWE5eHRpQ24tTV8tSmY0TEhyRzZzZ2hNNU1hN3FQWWtYTWZ1VGlGTGpudHpvbHh3aHdrR3NZWUFNMzJGMXQtUzdTSmViZGRaYlViV3k0RzFJOWxqMWNLQ2hnS0FTRVJvMmY0S2taUjYxbTBLM09yaDhOT09NdjU4dmFzbXBxUTd3djFnMHFMaGphS1ZHNWFqZjZWRFhuQzlpc2N2X2NPSlJzbHd4MUFFeXlFTWZOTHpRLVR5SUpwVXpnZWFhOWdSMXR4Nzc1SFU2V0pUemxKeE5FM3c?oc=5
